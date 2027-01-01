@@ -54,13 +54,13 @@ These checks were run on the affected iPhone:
 - After that cleanup, the phone had only App Store signed user apps
 - AIB Mobile was opened again and showed the same screen
 
-A diagnostic app using public libraries also ran on the same phone:
+A diagnostic app, [AIB Integrity Probe](AIBIntegrityProbe/), was built and run on the same phone to attest the public checks:
 
 - Expo Device jailbreak checks: clean
 - Official PingOne MFA SDK 2.4.2, the same version bundled in AIB Mobile: local `rooted` flag `false`
 - Apple App Attest: supported, key generation and attestation succeeded in the development environment
 
-Those public checks did not flag this iPhone as jailbroken.
+Those public checks did not flag this iPhone as jailbroken. The probe source and the redacted on-device report are in [`AIBIntegrityProbe/`](AIBIntegrityProbe/).
 
 ## What this report does not claim
 
@@ -71,7 +71,7 @@ The public evidence is:
 1. The phone is a stock iPhone 14 Pro on a supported iOS version
 2. The App Store AIB app shows the security-requirements / jailbreak lockout
 3. The usual customer-side explanations were checked and did not clear it
-4. Public jailbreak checks on the same phone returned clean results
+4. Public jailbreak checks on the same phone, run by [AIB Integrity Probe](AIBIntegrityProbe/), returned clean results
 5. AIB was contacted and did not restore access
 
 ## Customer impact
@@ -87,6 +87,15 @@ AIB support was contacted and gave generic troubleshooting answers. A formal com
 - Support: 0818 724 724, or +353 1 771 2424 from outside Ireland
 - [AIB complaint form](https://www.aib.ie/personal-forms/complaint-form)
 - [Financial Services and Pensions Ombudsman](https://www.fspo.ie)
+
+## Diagnostic application
+
+The attestation app used for this report is published in this repository:
+
+- Source: [`AIBIntegrityProbe/`](AIBIntegrityProbe/)
+- On-device report: [`AIBIntegrityProbe/results/probe-report-2027-01-01.txt`](AIBIntegrityProbe/results/probe-report-2027-01-01.txt)
+
+It reports Expo jailbreak checks, official PingOne MFA SDK 2.4.2 local results, and Apple App Attest. It does not bypass AIB’s checks, and it does not include AIB credentials or AIB’s encrypted app binary.
 
 ## GitHub reports
 

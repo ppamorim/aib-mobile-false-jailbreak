@@ -1,0 +1,49 @@
+AIB Integrity Probe
+generated: 2027-01-01T16:04:56Z
+device: iPhone 14 Pro, iOS 18.7.8
+bundle: com.ppamorim.AIBIntegrityProbe
+
+This is a redacted copy of the report produced on the affected phone.
+Device-specific keys, JWTs, and PingOne identifiers are omitted.
+
+## Device
+[info] Model: iPhone
+[info] iOS: iOS 18.7.8
+[info] Probe bundle: com.ppamorim.AIBIntegrityProbe
+[ok] Simulator: physical device
+
+## Expo isRootedExperimentalAsync
+[ok] canOpenURL cydia://: false
+[ok] jailbreak app paths: absent
+[ok] jailbreak system paths: absent
+[ok] canEditSystemFiles write: write failed as expected on a stock device
+[ok] Expo combined isJailbroken: all Expo checks clean
+
+## Environment
+[ok] Debugger attached: not traced
+[TRIP] Developer Mode sysctl: enabled (1)
+[ok] HTTP/HTTPS/SOCKS proxy: none
+[info] utun/ipsec interfaces: present. Stock iOS commonly has these even with no active VPN
+[ok] DYLD_INSERT_LIBRARIES: unset
+
+## Apple App Attest
+[ok] isSupported: supported
+[ok] generateKey: key generated
+[ok] attestKey: attestation succeeded. Development-signed probe uses Apple's development App Attest environment; AIB uses production
+
+## PingOne SDK 2.4.2
+[info] SDK: Official PingOneSDK 2.4.2, same version as AIB
+[ok] configure(Europe): configured
+[ok] getInfo errors: none
+[info] getInfo payload: {"Europe":{"users":[]}}
+[ok] local rooted flag: PingOne deviceRequirementsData.rooted = false
+[info] generateMobilePayload: payload generated
+[info] pair / DEVICE_INTEGRITY_FAILED: Not executed. Pairing needs an AIB PingOne pairing key and tenant. Local getInfo does not expose AIB's server integrity verdict
+
+## Not replicated
+[info] AIB SecurityChecksModule: Custom native module in the encrypted IPA
+[info] Daon Trust SDK 1.8.11: device integrity needs a TrustX server URL and FingerprintPro
+
+Notes:
+- Developer Mode was enabled during this probe run because the diagnostic app was installed from Xcode. AIB Mobile still showed the same security-requirements screen after Developer Mode was tested off.
+- These public checks did not flag the iPhone as jailbroken.

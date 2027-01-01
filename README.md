@@ -8,9 +8,9 @@ Related coverage: [AIB’s new app is locking out normal iPhones with a false ja
 
 I already contacted AIB. Support did not restore access. I already submitted a formal complaint. Nothing has been sorted. The same security screen is still there.
 
-Going public is my only remaining path.
+Private channels have been exhausted. Publishing this record is the remaining way to document the lockout.
 
-I do not care if AIB attempts to go against me for publishing this report.
+I am publishing this report, and I will keep it public, even if AIB attempts to go against me for doing so.
 
 ## Summary
 

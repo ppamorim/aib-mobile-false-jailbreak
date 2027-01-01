@@ -4,6 +4,14 @@ Public incident report for a false security block in the AIB Mobile iOS app.
 
 Related coverage: [AIB’s new app is locking out normal iPhones with a false jailbreak warning](https://goosed.ie/news/aib-rooted-iphone-issue/) (Goosed.ie, 8 September 2026).
 
+## Why this is public
+
+I already contacted AIB. Support did not restore access. I already submitted a formal complaint. Nothing has been sorted. The same security screen is still there.
+
+Going public is my only remaining path.
+
+I do not care if AIB attempts to go against me for publishing this report.
+
 ## Summary
 
 AIB Mobile is blocking a stock iPhone with this message:
@@ -64,12 +72,13 @@ The public evidence is:
 2. The App Store AIB app shows the security-requirements / jailbreak lockout
 3. The usual customer-side explanations were checked and did not clear it
 4. Public jailbreak checks on the same phone returned clean results
+5. AIB was contacted and did not restore access
 
 ## Customer impact
 
 AIB Mobile is also used to approve Internet Banking logins. When the app is blocked, the official fallback is browser banking with a card reader or an SMS code. That fallback is a poor substitute for mobile banking on the phone the customer actually carries.
 
-AIB support was contacted and gave generic troubleshooting answers. A formal complaint has been submitted.
+AIB support was contacted and gave generic troubleshooting answers. A formal complaint has been submitted. Nothing has been sorted.
 
 ## Official AIB pages
 
@@ -79,9 +88,37 @@ AIB support was contacted and gave generic troubleshooting answers. A formal com
 - [AIB complaint form](https://www.aib.ie/personal-forms/complaint-form)
 - [Financial Services and Pensions Ombudsman](https://www.fspo.ie)
 
+## GitHub reports
+
+GitHub search on 1 January 2027 found no dedicated public issue tracker for the 2026 iPhone false-jailbreak lockout besides this report. The GitHub reports that do exist for AIB Mobile are listed below. Most of them are Android / GrapheneOS compatibility reports.
+
+- [ppamorim/aib-mobile-false-jailbreak](https://github.com/ppamorim/aib-mobile-false-jailbreak) — this iPhone 14 Pro incident report
+- [PrivSec-dev/banking-apps-compat-report#202 — AIB Mobile](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/202) — Ireland Android compatibility thread; later comments record 2FA / security-update failures, and a July 2026 comment says the remaining paths were AIB web banking with a card reader or a stock-firmware device
+- [PrivSec-dev/banking-apps-compat-report#549 — AIB Ireland](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/549) — December 2024 report that AIB Mobile would not install from the Play Store on a Pixel 4a; closed as a duplicate of #202
+- [PrivSec-dev/banking-apps-compat-report#787 — AIB 2FA Issue](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/787) — November 2025 report of repeated “Authentication Failed” on Pixel 7 after AIB’s 2FA change
+- [PrivSec-dev/banking-apps-compat-report#1036 — AIB Mobile](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1036) — July 2026 report that AIB Mobile 26.6.28 returned “Your device isn't compatible with this version” on Pixel 9 and Pixel 10; closed as a duplicate of #202
+- [PrivSec-dev/banking-apps-compat-report#734 — AIB (NI) Mobile](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/734) — August 2025 Northern Ireland Android report that the app stopped working when Play Integrity failed
+- [PrivSec-dev/privsec.dev — Banking applications compatibility with GrapheneOS](https://github.com/PrivSec-dev/privsec.dev/blob/main/content/posts/android/Banking%20Applications%20compatibility%20with%20GrapheneOS.md) — lists AIB Mobile and AIB (NI) Mobile as incompatible, linking to #202 and #734
+
 ## Other public reports
 
-- [Goosed.ie: AIB’s new app is locking out normal iPhones with a false jailbreak warning](https://goosed.ie/news/aib-rooted-iphone-issue/)
-- [Goosed.ie: AIB’s new app experience has brought some issues](https://goosed.ie/news/aibs-new-app-experience-has-brought-some-issue/)
+### News
+
+- [Goosed.ie: AIB’s new app is locking out normal iPhones with a false jailbreak warning](https://goosed.ie/news/aib-rooted-iphone-issue/) (8 September 2026)
+- [Goosed.ie: AIB’s new app experience has brought some issues](https://goosed.ie/news/aibs-new-app-experience-has-brought-some-issue/) (25 September 2026)
+
+### Reddit
+
+- [r/ireland: The new AIB iOS app thinks my phone is jailbroken](https://www.reddit.com/r/ireland/comments/1vx6frq/the_new_aib_ios_app_thinks_my_phone_is_jailbroken/) (24 August 2026)
+- [r/AskIreland: AIB app thinks my iPhone is jailbroken?](https://www.reddit.com/r/AskIreland/comments/1vx7qtz/aib_app_thinks_my_iphone_is_jailbroken/) (24 August 2026)
+- [r/AskIreland: Anyone with AIB been able to resolve the issue with new app thinking phone is jailbroken?](https://www.reddit.com/r/AskIreland/comments/1w7xf0f/anyone_with_aib_been_able_to_resolve_the_issue/) (5 September 2026)
+- [r/irishpersonalfinance: AIB app feedback](https://www.reddit.com/r/irishpersonalfinance/comments/1wg1vu2/aib_app_feedback/) (14 September 2026; comments include a false-jailbreak lockout and a GrapheneOS lockout)
+- [r/AskIreland: AIB App Update?](https://www.reddit.com/r/AskIreland/comments/1wwyfod/aib_app_update/) (3 October 2026)
+- [r/AskIreland: Anyone else getting this error?](https://www.reddit.com/r/AskIreland/comments/1xjoma4/anyone_else_getting_this_error/) (30 October 2026)
+
+### Forums
+
+- [GrapheneOS: AIB mobile banking app — “Your device isn't compatible with this version”](https://discuss.grapheneos.org/d/37248-aib-mobile-banking-app-your-device-isnt-compatible-with-this-version) (June 2026)
+- [boards.ie: New banking access setup from today: AIB](https://www.boards.ie/discussion/2058015138/new-banking-access-setup-from-today-aib) (2019 reports of false rooted detection)
 
 If you are seeing the same screen on a non-jailbroken iPhone, keep a note of the app version, iOS version, device model, and the exact on-screen text. That record is useful for an AIB complaint.
